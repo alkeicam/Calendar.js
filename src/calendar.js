@@ -8727,7 +8727,8 @@ function calendarJs( elementOrId, options, searchOptions ) {
 
                     holidayTextItemsAnyCase.push( holidayText.toLowerCase() );
 
-                } else {
+                } else if(holidayTextItemsAnyCase.length == 0) {
+                    // only remove when there was no holiday for this day set already                    
                     dayElement.style.removeProperty( "background-color" );
                     dayElement.style.removeProperty( "color" );
                 }
